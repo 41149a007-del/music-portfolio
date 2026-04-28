@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>思涵 | Music Artist</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang TC",sans-serif;
+    background:#000;
+    color:white;
+}
+
+/* 背景漸層 */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top left,#ff375f55,transparent 40%),
+    radial-gradient(circle at bottom right,#7c3aed55,transparent 40%),
+    #000;
+    z-index:-1;
+}
+
+/* 導覽列 */
+nav{
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter:blur(20px);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    opacity:.8;
+}
+
+nav a:hover{
+    opacity:1;
+}
+
+/* 主畫面 */
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:40px;
+    gap:60px;
+    flex-wrap:wrap;
+}
+
+/* 專輯封面 */
+.cover{
+    width:360px;
+    height:360px;
+    border-radius:30px;
+    background:linear-gradient(135deg,#ff375f,#ff9500,#7c3aed);
+    box-shadow:0 25px 60px rgba(0,0,0,.5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:48px;
+    font-weight:800;
+    letter-spacing:2px;
+}
+
+/* 文字 */
+.info{
+    max-width:520px;
+}
+
+.info h1{
+    font-size:72px;
+    font-weight:800;
+    line-height:1;
+    margin-bottom:15px;
+}
+
+.info h2{
+    font-size:24px;
+    color:#ff375f;
+    margin-bottom:20px;
+}
+
+.info p{
+    color:#ddd;
+    line-height:1.8;
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 30px;
+    border-radius:999px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    font-weight:700;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* 歌曲區 */
+.section{
+    padding:80px 40px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.section h3{
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+.song{
+    background:rgba(255,255,255,.06);
+    border-radius:20px;
+    padding:18px 24px;
+    margin-bottom:14px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:.3s;
+}
+
+.song:hover{
+    background:rgba(255,255,255,.12);
+}
+
+.song span{
+    color:#aaa;
+}
+
+/* footer */
+footer{
+    text-align:center;
+    padding:50px 20px;
+    color:#777;
+}
+
+/* 手機版 */
+@media(max-width:768px){
+
+.info h1{
+    font-size:52px;
+}
+
+.cover{
+    width:280px;
+    height:280px;
+    font-size:38px;
+}
+
+.hero{
+    text-align:center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo"> Music</div>
+    <div>
+        <a href="#">首頁</a>
+        <a href="#">作品</a>
+        <a href="#">聯絡</a>
+    </div>
+</nav>
+
+<section class="hero">
+
+    <div class="cover">
+        思涵
+    </div>
+
+    <div class="info">
+        <h1>思涵</h1>
+        <h2>音樂創作人 / Singer</h2>
+
+        <p>
+            我是思涵。<br>
+            用旋律說故事，用歌聲表達情緒。<br>
+            擅長流行、抒情與氛圍感創作，讓每一首歌都成為回憶的一部分。
+        </p>
+
+        <a href="#" class="btn">立即收聽</a>
+    </div>
+
+</section>
+
+<section class="section">
+    <h3>熱門作品</h3>
+
+    <div class="song">
+        <div>01. 夜裡的星光</div>
+        <span>3:25</span>
+    </div>
+
+    <div class="song">
+        <div>02. 想你的節奏</div>
+        <span>4:01</span>
+    </div>
+
+    <div class="song">
+        <div>03. 留在回憶裡</div>
+        <span>3:44</span>
+    </div>
+
+    <div class="song">
+        <div>04. 下一站幸福</div>
+        <span>2:58</span>
+    </div>
+</section>
+
+<footer>
+© 2026 思涵 Official Music Page
+</footer>
+
+</body>
+</html>
