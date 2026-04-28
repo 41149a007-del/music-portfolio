@@ -1,0 +1,5 @@
+mkdir music-portfolio cd music-portfolio
+git init
+git add index.html git commit -m "初次提交：音樂個人頁面"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/music-portfolio.git git push -u origin main
